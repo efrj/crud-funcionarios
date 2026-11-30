@@ -1,0 +1,23 @@
+{
+  "name": "crud-funcionarios",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CRUD de funcionários com Node.js, Express, MongoDB, Moment.js, jQuery e Bootstrap.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@fontsource/familjen-grotesk": "^5.2.8",
+    "@fontsource/ibm-plex-mono": "^5.2.7",
+    "bootstrap": "^5.3.8",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "jquery": "^3.7.1",
+    "moment": "^2.30.1",
+    "mongoose": "^8.20.1"
+  }
+}

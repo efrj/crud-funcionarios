@@ -1,0 +1,110 @@
+:root {
+  --bs-body-font-family: "Familjen Grotesk", "Avenir Next", "Segoe UI", sans-serif;
+  --bs-font-sans-serif: "Familjen Grotesk", "Avenir Next", "Segoe UI", sans-serif;
+  --bs-primary: #16324f;
+  --bs-primary-rgb: 22, 50, 79;
+  --bs-link-color: #16324f;
+  --bs-link-hover-color: #102538;
+}
+
+.btn-primary {
+  --bs-btn-bg: #16324f;
+  --bs-btn-border-color: #16324f;
+  --bs-btn-hover-bg: #102538;
+  --bs-btn-hover-border-color: #102538;
+  --bs-btn-active-bg: #0c1c2b;
+  --bs-btn-active-border-color: #0c1c2b;
+  --bs-btn-disabled-bg: #16324f;
+  --bs-btn-disabled-border-color: #16324f;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #16324f;
+  --bs-btn-border-color: #16324f;
+  --bs-btn-hover-bg: #16324f;
+  --bs-btn-hover-border-color: #16324f;
+  --bs-btn-active-bg: #102538;
+  --bs-btn-active-border-color: #102538;
+}
+
+.form-control,
+.form-select {
+  font-size: max(1rem, 1em);
+}
+
+td time,
+.num {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-weight: 500;
+}
+
+.tabela-container {
+  container-type: inline-size;
+}
+
+.tabela-container .table {
+  min-width: 48rem;
+}
+
+.tabela-container .table thead th {
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.acoes {
+  white-space: nowrap;
+}
+
+@container (width < 640px) {
+  .tabela-container .table {
+    min-width: 0;
+  }
+
+  .tabela-container .table thead {
+    display: none;
+  }
+
+  .tabela-container .table tr {
+    display: grid;
+    gap: 0.4rem;
+    padding: 0.95rem 1rem;
+    border-bottom: 1px solid var(--bs-border-color);
+  }
+
+  .tabela-container .table td,
+  .tabela-container .table th {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    border: 0;
+    padding: 0;
+    text-align: right;
+  }
+
+  .tabela-container .table td:not(.acoes)::before,
+  .tabela-container .table th::before {
+    content: attr(data-label);
+    color: var(--bs-secondary-color);
+    font-weight: 600;
+    text-align: left;
+  }
+
+  .acoes {
+    justify-content: flex-end;
+    padding-top: 0.4rem;
+    white-space: normal;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .modal.fade .modal-dialog,
+  .fade {
+    transition: none;
+  }
+}
